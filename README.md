@@ -1,7 +1,6 @@
 # Haimabati Dey — Research Portfolio (GitHub Pages)
 
-A responsive, white-background academic research website inspired by the information hierarchy of [Dakshita Khurana's homepage](https://dakshitakhurana.com/). This is an original implementation: it does not copy her text, source code, branding, or images. The visual language uses restrained blue/cyan accents and original locally authored SVG scientific illustrations.
-
+ 
 ## Included pages
 
 - `index.html` — academic homepage, profile, selected research, contact links
